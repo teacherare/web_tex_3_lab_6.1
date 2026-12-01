@@ -10,5 +10,9 @@
     <button class="btn btn-primary">Sign in</button>
     <a class="ms-3" href="{{ route('password.request') }}">Forgot password?</a>
 </form>
-<p class="mt-3 mb-0">No account? <a href="{{ route('register') }}">Register</a></p>
+<p class="mt-3 mb-0">No account? @if (Route::has('password.request'))
+    <a href="{{ route('password.request') }}">
+        Forgot password?
+    </a>
+@endif</p>
 @endsection
